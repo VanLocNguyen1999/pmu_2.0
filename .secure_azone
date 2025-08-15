@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<azone>
+    <rzone name="R7FA4M2AB3CFL.rzone"/>
+    <partition>
+        <peripheral name="PORT0.CM33" group="PORT">
+            <slot name="P000.CM33" secure="true"/>
+            <slot name="P001.CM33" secure="true"/>
+            <slot name="P002.CM33" secure="true"/>
+            <slot name="P014.CM33" secure="true"/>
+            <slot name="P015.CM33" secure="true"/>
+        </peripheral>
+        <peripheral name="PORT1.CM33" group="PORT">
+            <slot name="P100.CM33" secure="true"/>
+            <slot name="P101.CM33" secure="true"/>
+            <slot name="P102.CM33" secure="true"/>
+            <slot name="P103.CM33" secure="true"/>
+            <slot name="P104.CM33" secure="true"/>
+            <slot name="P109.CM33" secure="true"/>
+            <slot name="P111.CM33" secure="true"/>
+            <slot name="P112.CM33" secure="true"/>
+        </peripheral>
+        <peripheral name="PORT2.CM33" group="PORT">
+            <slot name="P200.CM33" secure="true"/>
+            <slot name="P201.CM33" secure="true"/>
+            <slot name="P206.CM33" secure="true"/>
+            <slot name="P207.CM33" secure="true"/>
+        </peripheral>
+        <peripheral name="PORT3.CM33" group="PORT">
+            <slot name="P301.CM33" secure="true"/>
+            <slot name="P302.CM33" secure="true"/>
+        </peripheral>
+        <peripheral name="PORT4.CM33" group="PORT">
+            <slot name="P402.CM33" secure="true"/>
+            <slot name="P407.CM33" secure="true"/>
+            <slot name="P408.CM33" secure="true"/>
+            <slot name="P409.CM33" secure="true"/>
+        </peripheral>
+        <peripheral name="PORT5.CM33" group="PORT">
+            <slot name="P500.CM33" secure="true"/>
+        </peripheral>
+        <peripheral name="AGT1.CM33" group="AGT" security="s"/>
+        <peripheral name="GPT0.CM33" group="GPT" security="s"/>
+        <peripheral name="AGT2.CM33" group="AGT" security="s"/>
+        <peripheral name="ADC0.CM33" group="ADC" security="s"/>
+        <peripheral name="CAN0.CM33" group="CAN" security="s"/>
+        <peripheral name="ICU.CM33">
+            <slot name="IRQ0.CM33" secure="true"/>
+            <slot name="IRQ1.CM33" secure="true"/>
+            <slot name="IRQ2.CM33" secure="true"/>
+            <slot name="IRQ3.CM33" secure="true"/>
+            <slot name="IRQ4.CM33" secure="true"/>
+            <slot name="IRQ5.CM33" secure="true"/>
+            <slot name="IRQ6.CM33" secure="true"/>
+            <slot name="IRQ7.CM33" secure="true"/>
+            <slot name="IRQ8.CM33" secure="true"/>
+        </peripheral>
+    </partition>
+</azone>
